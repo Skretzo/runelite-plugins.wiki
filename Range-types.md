@@ -1,0 +1,10 @@
+# Overview of range types
+| Name | Official | Default value | Origin | Info | Illustration |
+|------|:--------:|:-------------:|:------:|------|:------------:|
+| Aggression range | ❌ No<sup>[1](https://twitter.com/JagexAsh/status/1445060418163073034)</sup> | 7 + 1 | Spawn point | `max range + attack range`.<br>Uses [Manhattan distance](https://en.wikipedia.org/wiki/Taxicab_geometry)<sup>[?]</sup> for melee, <br>otherwise [Chebyshev distance](https://en.wikipedia.org/wiki/Chebyshev_distance). | ?<br>![#FFFF0000](https://via.placeholder.com/15/FF0000/000000?text=+) `melee aggression range` |
+| Attack range | ✔️ Yes<sup>[1](https://twitter.com/JagexAsh/status/1445060418163073034)</sup> | Unknown,<br>but maybe 1 | Current NPC position<sup>[1](https://twitter.com/JagexAsh/status/1445060418163073034)</sup> | Maximum value of 10.<br>NPC size is accounted for. | ? |
+| Hunt range | ✔️ Yes<sup>[2](https://cdn.discordapp.com/attachments/269673599554551808/870042879307956244/hmm.PNG)</sup> | Unknown,<br>but not 5 | Current NPC position | NPC size is not accounted for. | ? |
+| Interaction range | ❌ No | 1 | Current NPC position,<br>but can be spawn point too<sup>[3](https://twitter.com/Skretzo/status/1450161474207367174)</sup> | Common for bankers.<br>Uses Chebyshev distance. | ? |
+| Max range | ✔️ Yes<sup>[2](https://cdn.discordapp.com/attachments/269673599554551808/870042879307956244/hmm.PNG)</sup> | 7 | Spawn point | ? | ![#FFFF00FF](https://via.placeholder.com/15/FF00FF/000000?text=+) `max range` |
+| Retreat range | ❌ No<sup>[1](https://twitter.com/JagexAsh/status/1445060418163073034)</sup> | 7 + 11 | Spawn point | `max range + 11`.<br>Involves both 1) the area in which you can initiate the retreat/fleeing mode and 2) the area the NPC will keep interaction/focus on the player while in retreat mode unless canceled by being attacked from within the max range. | ? |
+| Wander range | ✔️ Yes<sup>[2](https://cdn.discordapp.com/attachments/269673599554551808/870042879307956244/hmm.PNG)</sup> | 5 | Spawn point | ? | ![#FFFFFF00](https://via.placeholder.com/15/FFFF00/000000?text=+) `wander range` |
