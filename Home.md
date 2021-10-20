@@ -1,1 +1,4 @@
-Welcome to the runelite-plugins wiki!
+### Invalid movement
+
+### Radius markers
+- [Range types](../Range-types)
