@@ -1,8 +1,8 @@
 # Overview of range types
 | Name | Official | Default value | Origin | Info |
 |------|:--------:|:-------------:|:------:|------|
-| [Aggression range](##aggression-range) | ❌ No<sup>[1](https://twitter.com/JagexAsh/status/1445060418163073034)</sup> | 7 + 1 | Spawn point | `max range + attack range`.<br>Uses [Manhattan distance](https://en.wikipedia.org/wiki/Taxicab_geometry)<sup>[?]</sup> for melee, <br>otherwise [Chebyshev distance](https://en.wikipedia.org/wiki/Chebyshev_distance).<br>NPC size is accounted for. |
-| [Attack range](##attack-range) | ✔️ Yes<sup>[1](https://twitter.com/JagexAsh/status/1445060418163073034)</sup> | Unknown,<br>but maybe 1 | Current NPC position<sup>[1](https://twitter.com/JagexAsh/status/1445060418163073034)</sup> | Maximum value of 10.<br>NPC size is accounted for. |
+| [Aggression range](#aggression-range) | ❌ No<sup>[1](https://twitter.com/JagexAsh/status/1445060418163073034)</sup> | 7 + 1 | Spawn point | `max range + attack range`.<br>Uses [Manhattan distance](https://en.wikipedia.org/wiki/Taxicab_geometry)<sup>[?]</sup> for melee, <br>otherwise [Chebyshev distance](https://en.wikipedia.org/wiki/Chebyshev_distance).<br>NPC size is accounted for. |
+| [Attack range](#attack-range) | ✔️ Yes<sup>[1](https://twitter.com/JagexAsh/status/1445060418163073034)</sup> | Unknown,<br>but maybe 1 | Current NPC position<sup>[1](https://twitter.com/JagexAsh/status/1445060418163073034)</sup> | Maximum value of 10.<br>NPC size is accounted for. |
 | Hunt range | ✔️ Yes<sup>[2](https://cdn.discordapp.com/attachments/269673599554551808/870042879307956244/hmm.PNG)</sup> | Unknown,<br>but not 5 | Current NPC position | NPC size is not accounted for. |
 | Interaction range | ❌ No | 1 | Current NPC position,<br>but can be spawn point too<sup>[3](https://twitter.com/Skretzo/status/1450161474207367174)</sup> | Common for bankers.<br>Uses Chebyshev distance.<br>NPC size is accounted for. |
 | Max range | ✔️ Yes<sup>[2](https://cdn.discordapp.com/attachments/269673599554551808/870042879307956244/hmm.PNG)</sup> | 7 | Spawn point | NPC size is not accounted for. |
