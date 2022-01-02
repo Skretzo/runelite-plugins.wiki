@@ -29,4 +29,4 @@ Illustrations
 Illustrations
 | Default melee | Halberd melee | Example magic/ranged |
 |:-------------:|:-------------:|:--------------------:|
-| ![default melee attack range](https://i.imgur.com/wywJ3ic.png) | ![halberd melee attack range]() | ![example magic/ranged attack range](https://i.imgur.com/aBnYNS5.png) |
+| ![default melee attack range](https://i.imgur.com/nmjhPPy.png) | ![halberd melee attack range]() | ![example magic/ranged attack range](https://i.imgur.com/TSfdWY3.png) |
