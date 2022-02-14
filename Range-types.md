@@ -2,7 +2,7 @@
 | Name | Official | Default value | Origin | Info |
 |------|:--------:|:-------------:|:------:|------|
 | [Aggression range](#aggression-range) | ❌ No<sup>[1](https://twitter.com/JagexAsh/status/1445060418163073034)</sup> | 7 + 1 | Spawn point | `max range + attack range`. |
-| [Attack range](#attack-range) | ✔️ Yes<sup>[1](https://twitter.com/JagexAsh/status/1445060418163073034)</sup> | 1 | Current NPC position<sup>[1](https://twitter.com/JagexAsh/status/1445060418163073034)</sup> | Maximum value of 10.<br>Uses [Manhattan distance](https://en.wikipedia.org/wiki/Taxicab_geometry) for melee, otherwise [Chebyshev distance](https://en.wikipedia.org/wiki/Chebyshev_distance).<br>NPC size is accounted for. |
+| [Attack range](#attack-range) | ✔️ Yes<sup>[1](https://twitter.com/JagexAsh/status/1445060418163073034)</sup> | 1 | Current NPC position<sup>[1](https://twitter.com/JagexAsh/status/1445060418163073034)</sup> | Uses [Manhattan distance](https://en.wikipedia.org/wiki/Taxicab_geometry) for melee, otherwise [Chebyshev distance](https://en.wikipedia.org/wiki/Chebyshev_distance).<br>NPC size is accounted for. |
 | Hunt range | ✔️ Yes<sup>[2](https://cdn.discordapp.com/attachments/269673599554551808/870042879307956244/hmm.PNG)</sup> | Not 5 | Current NPC position | Uses Chebyshev distance.<br>NPC size is not accounted for. |
 | Interaction range | ❌ No | 1 | Current NPC position | Initiated through e.g. the `Talk-to` menu action.<br>Confined to `max range + 1`.<br>Uses Chebyshev distance.<br>NPC size is accounted for. |
 | Max range | ✔️ Yes<sup>[2](https://cdn.discordapp.com/attachments/269673599554551808/870042879307956244/hmm.PNG)</sup> | 7 | Spawn point | Uses Chebyshev distance.<br>NPC size is not accounted for. |
