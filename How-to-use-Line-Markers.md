@@ -1,0 +1,5 @@
+# How to use Line Markers
+
+A line marker can be added to a tile by shift right-clicking and selecting `Add line`. The line can then be rotated by still holding down shift and scrolling the mouse wheel up or down. This can also be changed later in the panel. Subsequent new lines added while still holding down the shift key will be added to the same line marker group. The group can be changed later in the panel. The colour and width of a line can be changed in the panel. A line can also be deleted in the panel or by shift right-clicking the tile it is on and selecting `Remove line`. Line marker groups can be toggled by pressing the visibility eye button. The number of line marker groups displayed in the panel can be reduced by changing the panel filter from `ALL` to `REGION`, `VISIBLE` or `INVISIBLE`. Alternatively you can use the search, which will display all groups where the name contains the search term.
+
+https://user-images.githubusercontent.com/53493631/225452904-c2855e82-14fd-40a7-8a92-f8820730964a.mp4
