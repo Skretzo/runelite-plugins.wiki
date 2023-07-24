@@ -41,6 +41,23 @@
 
 ***
 
+# No Examine
+## Version 1.4
+- Option to remove PoH remove menu options when building mode is off
+- Option to remove walk here menu options
+- The remove menu option is now only removed for game objects and not in the equipment tab while inside the player-owned house
+## Version 1.3
+- Option to not remove examine when the shift key is held down
+- Option to remove cancel
+## Version 1.2
+- Menu entries are now only removed when the menu is open
+## Version 1.1
+- Temporarily fixed a bug causing conflict with the core Menu Entry Swapper
+## Version 1.0
+- Initial version
+
+***
+
 # Tick Timestamp
 ## Version 1.1
 - The tick counter is now reset on login
