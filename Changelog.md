@@ -80,3 +80,9 @@
 - Added option to transcribe item IDs and sprite IDs
 ## Version 1.0
 - Initial version
+
+***
+
+# Video Recorder
+## Version 1.0
+- Initial version
