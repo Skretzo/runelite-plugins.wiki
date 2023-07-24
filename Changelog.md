@@ -1,3 +1,16 @@
+# Chat Success Rates
+## Version 1.1
+- Added a panel UI to visualize the distribution of success rates by skill level
+- Added a few integrated presets to track a selection of skilling actions:
+  - Pickpocketing NPCs
+  - Construction nail bending
+  - Lighting logs
+  - Crafting pottery
+## Version 1.0
+- Initial version
+
+***
+
 # Combat Roll
 ## Version 1.1
 - Combat rolls are now showing up on the equipment screen of the bank
