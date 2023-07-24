@@ -64,6 +64,31 @@
 
 ***
 
+# Radius Markers
+## Version 1.7
+- Exporting markers to the clipboard is now based on the current search term and/or selected filter instead of only visible markers
+## Version 1.6
+- Added a warning for loading and importing malformed marker config values, and null exception handling
+## Version 1.5
+- Added a copy button to export all visible markers to the clipboard
+- Added a paste button to import markers from the clipboard
+## Version 1.4
+- Fixed instance coordintes by using local instance coordinates instead of template coordinates in instances
+- Improved the minimap rendering by using a sprite mask for the minimap draw area clipping
+## Version 1.3
+- Added some config toggles to simplify the markers
+- Small code reorganization
+## Version 1.2
+- Added new radius types and fixed incorrect old ones
+  - Tool to convert and re-import old markers: [v1.1 to 1.2 conversion tool](https://skretzo.github.io/runelite-plugins/radius-markers/update-converter/) 
+## Version 1.1
+- Added marker searching in the panel
+- Added marker filtering in the panel
+## Version 1.0
+- Initial version
+
+***
+
 # Snakeman Mode
 ## Version 1.0
 - Initial version
