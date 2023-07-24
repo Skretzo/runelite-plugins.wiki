@@ -9,6 +9,8 @@
 ## Version 1.0
 - Initial version
 
+***
+
 # Identificator
 ## Version 1.1
 - The colour options in the config are now inside the colour config section
@@ -18,8 +20,27 @@
 ## Version 1.0
 - Initial version
 
+***
+
 # Tick Timestamp
 ## Version 1.1
 - The tick counter is now reset on login
+## Version 1.0
+- Initial version
+
+***
+
+# Transcriber
+## Version 1.4
+- Added option to transcribe NPC overhead text
+## Version 1.3
+- Added options to transcribe animation IDs, font IDs and model IDs
+- Added option to highlight the outline of the selected transcription
+- Added a few more default blacklisted widget group IDs
+## Version 1.2
+- Added support for transcribing all interfaces except widget group IDs in a blacklist
+## Version 1.1
+- Fixed certain books and scrolls not transcribing, e.g. `Intel report` and `Pirate message`
+- Added option to transcribe item IDs and sprite IDs
 ## Version 1.0
 - Initial version
