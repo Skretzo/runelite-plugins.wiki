@@ -64,6 +64,12 @@
 
 ***
 
+# Snakeman Mode
+## Version 1.0
+- Initial version
+
+***
+
 # Tick Timestamp
 ## Version 1.1
 - The tick counter is now reset on login
