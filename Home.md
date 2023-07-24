@@ -1,3 +1,16 @@
+# Changelog
+- [Chat Success Rates](wiki/Changelog#chat-success-rates)
+- [Combat Roll](wiki/Changelog#combat-roll)
+- [Identificator](wiki/Changelog#identificator)
+- [Invalid Movement](wiki/Changelog#invalid-movement)
+- [Line Markers](wiki/Changelog#line-markers)
+- [No Examine](wiki/Changelog#no-examine)
+- [Radius Markers](wiki/Changelog#radius-markers)
+- [Snakeman Mode](wiki/Changelog#snakeman-mode)
+- [Tick Timestamp](wiki/Changelog#tick-timestamp)
+- [Transcriber](wiki/Changelog#transcriber)
+- [Video Recorder](wiki/Changelog#video-recorder)
+
 # Plugins
 * ### ![small icon](https://raw.githubusercontent.com/skretzo/runelite-plugins/line-markers/src/main/resources/com/linemarkers/panel_icon.png) [Line Markers](wiki/Line-Markers)
   * #### [How to use Line Markers](wiki/Line-Markers#How-to-use-Line-Markers)
