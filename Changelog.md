@@ -25,6 +25,8 @@
 ***
 
 # Identificator
+## Version 1.2
+- Added option to log tick timestamp and player related IDs like animation, pose animation and graphic ID to a side panel
 ## Version 1.1
 - The colour options in the config are now inside the colour config section
 - Object overhead information is now also displayed upstairs
