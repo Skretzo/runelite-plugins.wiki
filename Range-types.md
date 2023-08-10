@@ -19,6 +19,9 @@
 ![#00FFFF](https://via.placeholder.com/15/00FFFF/000000?text=+) `spawn point`  
 ![#FFFF00](https://via.placeholder.com/15/FFFF00/000000?text=+) `wander range`
 
+![illustration](https://github.com/Skretzo/runelite-plugins/assets/53493631/e344b5d8-22c5-4299-8679-38cf5e751b4d)  
+_Illustration of radius markers for a barbarian ranger in Barbarian Village._
+
 ## Aggression range
 The aggression range (also known as _aggro_ range) is the combination of the [max range](#max-range) and the [attack range](#attack-range) of an NPC. It defines the outer limit of where the player can stand and still be attacked by the NPC. However, the NPC can (if forced by the player using e.g. a dragon spear special attack) attack the player from outside the aggression range as long as the player is standing inside. The shape of the aggression range depends on the attack type of the NPC and thus the [attack range](#attack-range). The origin of the aggression range is the same as that of the [max range](#max-range); the static spawn point of the NPC. The aggression range is accounting for the size of the NPC in the same way as the [attack range](#attack-range).
 
