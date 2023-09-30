@@ -8,3 +8,7 @@ https://user-images.githubusercontent.com/53493631/225458428-f8549ea8-5b2c-4fd4-
 - ## All my markers are gone !?!
   You have probably accidentally clicked the filter button so that no markers meet the selected filter criteria. Click the filter button until it says `ALL` to see every existing marker.  
 ![filter-button](https://github.com/Skretzo/runelite-plugins/assets/53493631/e184d848-3577-4415-a4b7-6b56f9ac07a8)
+- ## How can I export only a single marker group?
+  The export button will include all the marker groups that are currently displayed in the panel. Use the search or the filter button to display fewer marker groups in the panel.
+- ## How can I remind myself where and what a marker is used for if I did not give it a useful name?
+  Enter the (currently useless) name of the marker group in question in the search bar. Open the in-game world map and pan/zoom around to see if you can find it, as it will be the only marker that can show up when world map when it has been searched/filtered. If this process is too tedious you can export the marker, paste it into a text editor and look at the `x` and `y` coordinate values. These numbers can be looked up in an [interactive world map](https://mejrs.github.io/osrs). 
