@@ -1,4 +1,6 @@
 # Chat Success Rates
+## Version 1.2
+- Added pet fish catch rate
 ## Version 1.1
 - Added a panel UI to visualize the distribution of success rates by skill level
 - Added a few integrated presets to track a selection of skilling actions:
