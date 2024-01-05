@@ -86,6 +86,10 @@
 ***
 
 # Radius Markers
+## Version 1.9
+- No longer mark NPCs without name
+## Version 1.8
+- No longer mark null NPCs
 ## Version 1.7
 - Exporting markers to the clipboard is now based on the current search term and/or selected filter instead of only visible markers
 ## Version 1.6
