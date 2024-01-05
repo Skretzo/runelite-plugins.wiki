@@ -88,6 +88,8 @@
 # Radius Markers
 ## Version 1.9
 - No longer mark NPCs without name
+- Prevented the colour picker from opening off-screen
+- Removed malformed/invalid null markers
 ## Version 1.8
 - No longer mark null NPCs
 ## Version 1.7
