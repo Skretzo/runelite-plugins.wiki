@@ -55,6 +55,12 @@
 ***
 
 # Line Markers
+## Version 1.3
+- Fixed NPEs when importing malformed markers from config or clipboard
+## Version 1.2
+- Replaced `HotkeyListener` with `KeyListener` to allow `shift`+`/` and `shift`+`5` on macOS Ventura while listening for the `shift` key
+## Version 1.1
+- Added option to combine entire line marker groups by renaming to the same name
 ## Version 1.0
 - Initial version
 
