@@ -30,7 +30,9 @@
 ## Version 1.6
 - Added option to show transformed/morphed game object and NPC ids  
 ![object-morph-id](https://github.com/Skretzo/runelite-plugins/assets/53493631/c35b1e42-c123-4388-946e-107739370da3)  
-![npc-morph-id](https://github.com/Skretzo/runelite-plugins/assets/53493631/e70e6203-2587-468c-b11b-e78757e40d78)
+![npc-morph-id](https://github.com/Skretzo/runelite-plugins/assets/53493631/e70e6203-2587-468c-b11b-e78757e40d78)  
+- Added option to show ground object, decorative object and wall object transformed/morph ids
+- Added option to show ground object, decorative object and wall object animation ids
 ## Version 1.5
 - Added dynamic game object animation ids  
 ![object-animation-id](https://github.com/Skretzo/runelite-plugins/assets/53493631/fa443145-b38b-4c5c-b1be-d982125eb511)
