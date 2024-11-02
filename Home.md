@@ -11,6 +11,8 @@
 - [Transcriber](wiki/Changelog#transcriber)
 - [Video Recorder](wiki/Changelog#video-recorder)
 
+# [Issues, bugs, suggestions and help](wiki/Issues,-bugs,-suggestions-and-help)
+
 # Plugins
 * ### ![small icon](https://raw.githubusercontent.com/skretzo/runelite-plugins/line-markers/src/main/resources/com/linemarkers/panel_icon.png) [Line Markers](wiki/Line-Markers)
   * #### [How to use Line Markers](wiki/Line-Markers#How-to-use-Line-Markers)
